@@ -1,0 +1,21 @@
+{
+  "nom": "Advantista Mihazona ny Foto-pinoana 1889",
+  "logo": null,
+  "titre": "Advantista Mihazona ny Foto-pinoana 1889 eto Madagasikara.",
+  "citation": "Mihazona ny lala-masaka hatry ny ela.",
+  "bouton": {"texte": "Contactez-nous", "lien": "#contact"},
+  "menu": [
+    {"texte": "Accueil", "lien": "index.html"},
+    {"texte": "A propos", "lien": "#"},
+    {"texte": "Etudes", "lien": "index.html#livres"},
+    {"texte": "Histoire", "lien": "#"},
+    {"texte": "Famelabelarana", "lien": "#"},
+    {"texte": "Nous contacter", "lien": "#contact"}
+  ],
+  "contact": {
+    "adresse": "Cité LTP Bat E1 Ivandry, Antananativo, Madagascar",
+    "telephone": "+261 34 55 491 51",
+    "email": "rasolofondraiben02@gmail.com",
+    "facebook": "Andriamanitra Tokana sady Marina sy Jesosy Kristy Zanany"
+  }
+}

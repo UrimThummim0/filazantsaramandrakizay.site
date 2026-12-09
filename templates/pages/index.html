@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block contenu %}
+<header class="hero"><div class="in">
+  <h1>{{ site.titre }}</h1>
+  <q>{{ site.citation }}</q>
+  <a class="cta" href="{{ site.bouton.lien }}">{{ site.bouton.texte }}</a>
+</div></header>
+
+<main class="books" id="livres">
+  <h2>Livres disponibles en PDF</h2>
+  <p class="sub">Téléchargez chaque livre gratuitement et lisez-le sur l’appareil de votre choix.</p>
+  <div class="grid" id="grid">
+    {% for l in livres %}
+    <div class="book" data-recherche="{{ (l.titre ~ ' ' ~ l.auteur ~ ' ' ~ l.categorie) | lower }}">
+      {% if l.couverture %}
+        <img class="cover-img" src="{{ l.couverture }}" alt="Couverture de {{ l.titre }}">
+      {% else %}
+        <div class="cover" style="background:{{ l.couleur }}" aria-hidden="true"><b>{{ l.titre }}</b><i>{{ l.auteur }}</i></div>
+      {% endif %}
+      <h3>{{ l.titre }}</h3>
+      <p class="meta">{{ l.auteur }}, {{ l.categorie }}</p>
+      <a class="dl" href="{{ l.pdf }}" target="_blank" rel="noopener">Télécharger le PDF</a>
+    </div>
+    {% endfor %}
+    <p class="vide" id="vide" hidden>Aucun livre ne correspond à cette recherche.</p>
+  </div>
+</main>
+{% endblock %}

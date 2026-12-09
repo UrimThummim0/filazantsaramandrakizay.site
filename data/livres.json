@@ -1,0 +1,8 @@
+[
+  {"titre": "Le Premier Livre", "auteur": "Votre nom", "categorie": "Étude biblique",
+   "pdf": "pdf/premier-livre.pdf", "couverture": null, "couleur": "linear-gradient(#3b5a4a,#1f3328)"},
+  {"titre": "Guide pratique", "auteur": "Votre nom", "categorie": "Guide",
+   "pdf": "pdf/guide-pratique.pdf", "couverture": null, "couleur": "linear-gradient(#7a4a2a,#3d2414)"},
+  {"titre": "Recueil de textes", "auteur": "Votre nom", "categorie": "Recueil",
+   "pdf": "pdf/recueil.pdf", "couverture": null, "couleur": "linear-gradient(#3b4a7a,#1d2540)"}
+]

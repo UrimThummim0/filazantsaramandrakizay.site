@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}{{ site.nom }}{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body id="top">
+
+<nav class="nav"><div class="in">
+  {% if site.logo %}
+    <a href="index.html" aria-label="Accueil"><img class="logo-img" src="{{ site.logo }}" alt="{{ site.nom }}"></a>
+  {% else %}
+    <a class="logo" href="index.html" aria-label="Accueil"></a>
+  {% endif %}
+  <div class="menu">
+    {% for item in site.menu %}<a href="{{ item.lien }}">{{ item.texte }}</a>{% endfor %}
+  </div>
+  <button class="sbtn" id="sbtn" type="button" aria-label="Rechercher un livre">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m21 21-4.5-4.5"/></svg>
+  </button>
+  <input class="search" id="q" type="search" placeholder="Rechercher un livre" aria-label="Rechercher un livre">
+</div></nav>
+
+{% block contenu %}{% endblock %}
+
+<footer id="contact"><div class="in">
+  <div class="flogo" role="img" aria-label="Logo"></div>
+  <ul>
+    <li>{{ site.contact.adresse }}</li>
+    <li><a href="tel:{{ site.contact.telephone | replace(' ', '') }}">{{ site.contact.telephone }}</a></li>
+    <li><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+    <li>{{ site.contact.facebook }}</li>
+  </ul>
+</div></footer>
+
+<script src="static/js/recherche.js"></script>
+</body>
+</html>
